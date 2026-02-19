@@ -1,0 +1,15 @@
+# Configuration Backend Conciergerie Saint-Martin
+# Copiez ce fichier en .env et remplissez avec vos vraies valeurs
+
+# Port du serveur (3001 par défaut, Railway choisira automatiquement en production)
+PORT=3001
+
+# ═══════════════════════════════════════════════════════════
+# SUPABASE - Récupérez ces valeurs depuis votre projet Supabase
+# ═══════════════════════════════════════════════════════════
+
+# URL de votre projet Supabase (ex: https://abcdefgh.supabase.co)
+SUPABASE_URL=VOTRE_PROJECT_URL_ICI
+
+# Clé publique anon de Supabase (commence par eyJ...)
+SUPABASE_KEY=VOTRE_ANON_KEY_ICI
